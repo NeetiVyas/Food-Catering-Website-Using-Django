@@ -30,7 +30,6 @@ urlpatterns = [
     path('xmlapii', views.read_xml),
     path('about/', views.AboutPage, name='about'),
     path('service', views.ServicePage, name='service')
-    #path('menu/',views.menu_service)
 ]
 if settings.DEBUG :
     urlpatterns += static(settings.MEDIA_URL, document_root = settings.MEDIA_ROOT)

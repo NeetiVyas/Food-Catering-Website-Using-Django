@@ -137,6 +137,6 @@ EMAIL_PORT = 465  # Common port for SMTP with TLS
 EMAIL_USE_TLS = False  # Use TLS if supported
 EMAIL_USE_SSL = True
 EMAIL_HOST_USER = 'vyasneeti0115@gmail.com'  # Your email address
-EMAIL_HOST_PASSWORD = 'dqic vdwj lcis hdsy'  # Your email password
+EMAIL_HOST_PASSWORD = ''  # Your email password
 DEFAULT_FROM_EMAIL = 'vyasneeti0115@gmail.com'  # Default "from" address
 
